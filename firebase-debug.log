@@ -1,0 +1,15 @@
+[debug] [2025-07-06T13:25:10.805Z] ----------------------------------------------------------------------
+[debug] [2025-07-06T13:25:11.646Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\hp\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-07-06T13:25:11.647Z] CLI Version:   14.9.0
+[debug] [2025-07-06T13:25:11.647Z] Platform:      win32
+[debug] [2025-07-06T13:25:11.647Z] Node Version:  v22.15.0
+[debug] [2025-07-06T13:25:11.694Z] Time:          Sun Jul 06 2025 06:25:11 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-07-06T13:25:11.695Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-07-06T13:25:11.742Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-07-06T13:25:20.226Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\hp\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:267:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
